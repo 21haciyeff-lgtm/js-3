@@ -1,16 +1,14 @@
-let text = prompt("Metni daxil edin");
-let i = 0
-let sec = false;
-while (i < text.length) {
-  if (text[i] >= '0' && text[i] <= '9') {
-    sec = true;
-    break;
+let arr = [7, 3, 5, 9, 2, 12];
+let newArr = [];
+
+for (let i = 0; i < arr.length; i++) {
+  if (arr[i] < 5) {
+    newArr.push(arr[i]);
   }
-  i++;
+
+  if (arr[i] > 5) {
+    newArr.unshift(arr[i]);
+  }
 }
 
-if (sec) {
-  console.log(" Metnde reqem var.");
-} else {
-  console.log("Metnde reqem yoxdur.");
-}
+console.log(newArr);
