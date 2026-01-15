@@ -1,14 +1,11 @@
-let arr = [7, 3, 5, 9, 2, 12];
-let newArr = [];
+let user = {
+    name: "Alice",
+    age: 45,
+    retirementAge: 65
+};
 
-for (let i = 0; i < arr.length; i++) {
-  if (arr[i] < 5) {
-    newArr.push(arr[i]);
-  }
-
-  if (arr[i] > 5) {
-    newArr.unshift(arr[i]);
-  }
+function yearsUntilRetirement(user) {
+    return user.retirementAge - user.age;
 }
 
-console.log(newArr);
+console.log(`${user.name} nin pensiyayaya qalmasına ${yearsUntilRetirement(user)} il qalıb.`);
