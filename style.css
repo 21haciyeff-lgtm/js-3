@@ -1,0 +1,14 @@
+  img {
+    width: 400px;
+    height: 300px;
+  }
+.btn{height: 40px;
+  padding: 0 15px;
+  cursor: pointer;
+ 
+}
+.container{
+  display:flex;
+  align-items: center;
+  gap: 10px;
+}
