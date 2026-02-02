@@ -1,8 +1,8 @@
 const images = [
-  "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwW_NcLKvEvMT1Z5iXckzU1PJk6XnQzFyQeg&s",
-  "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0mRRSCRYvXVD0B5uf1h9GhMIVf1KwQIV0nQ&s",
-  "https://cdn-3.motorsport.com/images/amp/Yv89RdL0/s6/bmw-m4-gt3-1.jpg",
-  "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvWYsWxxBQ4m2qlbU12hO7-PHRsHjpu6RcPw&s"
+  "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnDim1UfuXkxNMIEXeEhmE_Yg0cu8FosK_6g&s",
+  "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkhYUVPqrX65v7WmieBCjfXMMFtbNDd2OQBg&s",
+  "https://cdn.auto.az/az/5cd/748/fec2b21a78b88488a3de5698f0d9e258t",
+  "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJadvwUqELTTzUfU82CEWRkvPMmAwYJhDBjA&s"
 ];
 
 let index = 0;
